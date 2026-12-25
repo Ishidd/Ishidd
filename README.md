@@ -16,38 +16,58 @@
  Kenneth Terrado Reyes  ·  Full-stack development
 ```
 
+![Profile views](https://komarev.com/ghpvc/?username=Ishidd&label=Profile%20views&color=64748b&style=flat-square)
+
 **BS Computer Science** · STI College Caloocan · Expected 2027  
 Currently exploring applied AI and workflow automation.  
 Open to internships, developer events and collaborations.
 
 ## Selected work
 
-### [ginhawa](https://ginhawa.app) · Student wellbeing
+<table>
+<tr><td width="100%">
+
+### `01`  [ginhawa](https://ginhawa.app) · Student wellbeing
 
 **Lead developer & UI/UX designer** · Capstone project
 
-Students can check in on their stress levels, get AI-assisted recommendations and request a consultation. The Flutter app and React admin portal share a Firebase backend.
+Students can track stress, get AI-assisted recommendations and request a consultation. The mobile app and admin portal share a Firebase backend.
+
+`Flutter` `React` `Vite` `Firebase`
 
 [Website](https://ginhawa.app) · [Admin portal](https://admin.ginhawa.app) · [Landing page source](https://github.com/Ishidd/ginhawa-landing)
 
-### Healing Haven · Clinic scheduling
+</td></tr>
+<tr><td width="100%">
 
-Patients choose an available time and request an appointment. Clinic staff can approve requests or cancel with a reason. Built with Flutter and Firebase.
+### `02`  Healing Haven · Clinic scheduling
+
+Patients choose an available time and request an appointment. Clinic staff can approve requests or explain why an appointment was canceled.
+
+`Flutter` `Firebase`
+
+</td></tr>
+</table>
 
 ## Tech stack
 
-<img src="https://skillicons.dev/icons?i=dart,flutter,js,react,vite,astro,py,firebase,postgres,docker" width="440" alt="Dart, Flutter, JavaScript, React, Vite, Astro, Python, Firebase, PostgreSQL and Docker" />
+### Languages
 
-<details>
-<summary>Languages, frameworks and tools</summary>
+<img src="https://skillicons.dev/icons?i=dart,cs,java,py,js,css" width="270" alt="Dart, C#, Java, Python, JavaScript, CSS" />
 
-- **Languages** · Dart, JavaScript, Python, Java, C#
-- **Mobile** · Flutter, React Native, Expo
-- **Web** · React, Vite, Astro, Next.js, CSS, Tailwind CSS, Three.js
-- **Data** · Firebase, PostgreSQL, MySQL
-- **Tools & deployment** · Git, Docker, Cloudflare, Vercel
+Dart · C# · Java · Python · JavaScript · CSS
 
-</details>
+### Web & mobile
+
+<img src="https://skillicons.dev/icons?i=react,vite,astro,nextjs,tailwind,threejs,flutter" width="316" alt="React, Vite, Astro, Next.js, Tailwind CSS, Three.js, Flutter" /> <img src="https://img.shields.io/badge/Expo-242938?style=for-the-badge&amp;logo=expo&amp;logoColor=white" height="39" alt="Expo" />
+
+React + Vite · Astro · Next.js · Tailwind CSS · Three.js · Flutter · React Native + Expo
+
+### Data & infrastructure
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,docker,git,cloudflare,vercel" width="316" alt="PostgreSQL, MySQL, Firebase, Docker, Git, Cloudflare, Vercel" />
+
+PostgreSQL · MySQL · Firebase · Docker · Git · Cloudflare · Vercel
 
 ## GitHub activity
 
@@ -57,4 +77,4 @@ Patients choose an available time and request an appointment. Clinic staff can a
 
 <p align="center"><code>2027 lock in.</code></p>
 
-<!-- Icons by Skill Icons (MIT). Activity by GitHub Readme Streak Stats. -->
+<!-- Icons by Skill Icons (MIT) and Shields.io. Activity by GitHub Readme Streak Stats. Profile views by Komarev. -->
