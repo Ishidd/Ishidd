@@ -1,61 +1,102 @@
 ```text
- _  __  _____   _   _   _   _   _____   _____   _   _
-| |/ / | ____| | \ | | | \ | | | ____| |_   _| | | | |
-| ' /  |  _|   |  \| | |  \| | |  _|     | |   | |_| |
-| . \  | |___  | |\  | | |\  | | |___    | |   |  _  |
-|_|\_\ |_____| |_| \_| |_| \_| |_____|   |_|   |_| |_|
-
- _____   _____   ____    ____       _      ____     ___        ____    _____  __   __  _____   ____
-|_   _| | ____| |  _ \  |  _ \     / \    |  _ \   / _ \      |  _ \  | ____| \ \ / / | ____| / ___|
-  | |   |  _|   | |_) | | |_) |   / _ \   | | | | | | | |     | |_) | |  _|    \ V /  |  _|   \___ \
-  | |   | |___  |  _ <  |  _ <   / ___ \  | |_| | | |_| |     |  _ <  | |___    | |   | |___   ___) |
-  |_|   |_____| |_| \_\ |_| \_\ /_/   \_\ |____/   \___/      |_| \_\ |_____|   |_|   |_____| |____/
+┌─ ishidd@workspace · ~/profile ─────────────────────────────────┐
+│                                                                │
+│  _  __  _____   _   _   _   _   _____   _____   _   _          │
+│ | |/ / | ____| | \ | | | \ | | | ____| |_   _| | | | |         │
+│ | ' /  |  _|   |  \| | |  \| | |  _|     | |   | |_| |         │
+│ | . \  | |___  | |\  | | |\  | | |___    | |   |  _  |         │
+│ |_|\_\ |_____| |_| \_| |_| \_| |_____|   |_|   |_| |_|         │
+│                                                                │
+│  ____    _____  __   __  _____   ____                          │
+│ |  _ \  | ____| \ \ / / | ____| / ___|                         │
+│ | |_) | |  _|    \ V /  |  _|   \___ \                         │
+│ |  _ <  | |___    | |   | |___   ___) |                        │
+│ |_| \_\ |_____|   |_|   |_____| |____/                         │
+│                                                                │
+│ KENNETH TERRADO REYES                                          │
+│ FULL-STACK DEVELOPMENT / APPLIED AI / AUTOMATION               │
+│ BS COMPUTER SCIENCE · CLASS OF 2027                            │
+│                                                                │
+│ 2027 lock in.                                                  │
+└────────────────────────────────────────────────────────────────┘
 ```
 
-**2027 lock in.** &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=Ishidd&label=Profile%20views&color=64748b&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=Ishidd&label=Profile%20views&color=64748b&style=flat-square)
 
-# Hey, I'm Kenneth.
+---
 
-**Full-stack development · Applied AI · Automation**
+## 01 / PROFILE
 
-I'm a Computer Science student who enjoys building software around real problems. Most of my work is in web and mobile development, and I'm currently exploring how to integrate AI into practical systems and automate repetitive workflows.
-
-## About me
-
-- **Education:** BS Computer Science, STI College Caloocan (2023–2027, expected)
-- **Currently:** 7th semester of 8
-- **Learning:** Applied AI engineering, intelligent systems and workflow automation
-- **Open to:** Internship opportunities, developer communities, tech events and collaborations
-
-## Selected work
-
-| Project | Overview |
+| Field | Detail |
 | :--- | :--- |
-| **ginhawa** · [Website](https://ginhawa.app) · [Admin portal](https://admin.ginhawa.app) | Lead Developer & UI/UX Designer for a student wellbeing capstone. A mobile app for stress check-ins and personalized support, alongside a web portal for guidance staff. Built with Flutter, React, Vite and Firebase. |
-| **Healing Haven** · *In refinement* | A mobile clinic scheduling and appointment management project built with Flutter and Firebase. I'm polishing it before making the repository public. |
+| Education | BS Computer Science · STI College Caloocan |
+| Academic year | 2023–2027 (expected) · Semester 7 of 8 |
+| Focus | Full-stack development, applied AI engineering, automation |
+| Current studies | AI-integrated systems and workflow automation |
+| Interests | Practical software solutions for real-world problems |
+| Availability | Internships, technical events, developer communities, collaborations |
 
-## Technologies I work with
+---
 
-**Languages**  
+## 02 / FEATURED PROJECTS
+
+### ginhawa
+
+**Lead Developer & UI/UX Designer** · Student wellbeing capstone
+
+Stress check-ins, AI-assisted wellbeing guidance and consultation requests for students. Includes a Flutter mobile app, React/Vite administration portal and Firebase backend.
+
+[Website ↗](https://ginhawa.app) · [Admin portal ↗](https://admin.ginhawa.app)
+
+### Healing Haven
+
+**Mobile app development** · In refinement
+
+Clinic scheduling and appointment management application built with Flutter and Firebase. Repository publication pending.
+
+---
+
+## 03 / TECH STACK
+
+### `/usr/bin` · Languages
+
 ![Dart, C#, Java, Python, JavaScript, CSS](https://skillicons.dev/icons?i=dart,cs,java,py,js,css)
-  
+
 Dart · C# · Java · Python · JavaScript · CSS
 
-**Web & mobile**  
-![React, Vite, Astro, Next.js, Tailwind CSS, Three.js](https://skillicons.dev/icons?i=react,vite,astro,nextjs,tailwind,threejs)  
-![Flutter](https://skillicons.dev/icons?i=flutter) <img src="https://img.shields.io/badge/Expo-242938?style=for-the-badge&logo=expo&logoColor=white" height="40" alt="Expo" />
+### `/srv/web` · Frontend
 
-React + Vite · Astro · Next.js · Tailwind CSS · Three.js · Flutter · React Native + Expo
+![React, Vite, Astro, Next.js, Tailwind CSS, Three.js](https://skillicons.dev/icons?i=react,vite,astro,nextjs,tailwind,threejs)
 
-**Data & infrastructure**  
-![PostgreSQL, MySQL, Firebase, Docker, Git, Cloudflare, Vercel](https://skillicons.dev/icons?i=postgres,mysql,firebase,docker,git,cloudflare,vercel)
+React · Vite · Astro · Next.js · Tailwind CSS · Three.js
 
-PostgreSQL · MySQL · Firebase · Docker · Git · Cloudflare · Vercel
+### `/opt/mobile` · Mobile
 
-## What's next
+![Flutter, React](https://skillicons.dev/icons?i=flutter,react) <img src="https://img.shields.io/badge/Expo-242938?style=for-the-badge&logo=expo&logoColor=white" height="40" alt="Expo" />
 
-I'm working toward becoming a full-stack developer and applied AI engineer. My aim is to ship useful products, learn from real users and make automation a natural part of how I build.
+Flutter · React Native · Expo
 
-Always happy to connect with people who enjoy building, learning and solving problems together.
+### `/var/data` · Databases & services
+
+![PostgreSQL, MySQL, Firebase](https://skillicons.dev/icons?i=postgres,mysql,firebase)
+
+PostgreSQL · MySQL · Firebase
+
+### `/etc/infra` · Infrastructure & tooling
+
+![Docker, Git, Cloudflare, Vercel](https://skillicons.dev/icons?i=docker,git,cloudflare,vercel)
+
+Docker · Git · Cloudflare · Vercel
+
+---
+
+## 04 / 2027 TARGETS
+
+```text
+[ ] Graduate in Computer Science
+[ ] Deepen applied AI engineering and automation skills
+[ ] Build and deploy solutions for real users
+[ ] Connect with the developer community
+```
 
 <!-- Technology icons: https://github.com/tandpfun/skill-icons (MIT); Expo mark via Shields.io. -->
